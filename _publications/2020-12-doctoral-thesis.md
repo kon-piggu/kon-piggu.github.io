@@ -1,7 +1,7 @@
 ---
 title: "Bricolage with idle resources: the study on its elements, process and performance"
 collection: publications
-permalink:
+permalink:/publication/2020-12-doctoral-thesis.md
 excerpt: 
 date: 2020-12-20
 venue: DOCTROAL DISSERTATION (unpublished)
